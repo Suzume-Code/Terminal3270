@@ -12,19 +12,18 @@
 
 MS-DOS で `コンパイル.bat` を実行し、ビルドしてください。<br>
 素のウィンドウズで実行できる環境であれば問題ありません。<br>
-Open3270 はベットビルドして、Open3270.dll を用意してください。
+Open3270 は予めビルドして、Open3270.dll を用意してください。
 
 ```
---+ Terminal3270
-  |
-  +-- Open3270.dll
-  |
-  +-+ src
-    | 
-    +-- AssemblyInfo.cs
-    +-- Terminal3270Connection.cs
-    +-- Terminal3270Control.cs
-    +-- Terminal3270Properties.cs
+📂 Terminal3270
+ ├─📄 コンパイル.bat
+ ├─📄 Open3270.dll          ※予めコンパイル／ビルドしてください。
+ ├─📄 Terminal3270.dll      ※コンパイル.batで生成します。
+ └─📂 src
+    ├─📄 AssemblyInfo.cs
+    ├─📄 Terminal3270Connection.cs
+    ├─📄 Terminal3270Control.cs
+    └─📄 Terminal3270Properties.cs
 ```
 
 ## ホストアプリでの利用 / Use in the Host Application
