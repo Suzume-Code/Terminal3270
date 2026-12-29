@@ -24,6 +24,13 @@ Open3270 は予めビルドして、Open3270.dll を用意してください。
     ├─📄 Terminal3270Connection.cs
     ├─📄 Terminal3270Control.cs
     └─📄 Terminal3270Properties.cs
+📂 Terminal3270Test
+ ├─📄 コンパイル.bat
+ ├─📄 Open3270.dll          ※予めコンパイル／ビルドしてください。
+ ├─📄 Terminal3270.dll      ※予めコンパイル／ビルドしてください。
+ ├─📄 app.ico
+ └─📂 src
+    └─📄 Program.cs
 ```
 
 ## ホストアプリでの利用 / Use in the Host Application
